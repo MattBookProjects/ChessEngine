@@ -4,4 +4,11 @@
 
 bool testSquareIndexToBitboard();
 
+
+bool testGetSquareIndexesFromBitboard();
+
+
+template <typename T>
+void printVector(std::vector<T> vec);
+
 #endif

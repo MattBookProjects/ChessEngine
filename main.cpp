@@ -292,6 +292,7 @@ int main(int argc, char **argv){
 
 
     testSquareIndexToBitboard();
+    testGetSquareIndexesFromBitboard();
 
 
     /*//test_init_chessboard();

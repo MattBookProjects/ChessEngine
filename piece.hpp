@@ -73,6 +73,8 @@ inline Piece getPlayerKing(Player player){
     return player == Player::White ? Piece::WhiteKing : Piece::BlackKing;
 }
 
+
+
 class PieceMoveBehaviour{
     public:
         virtual std::vector<std::unique_ptr<Move>> getLegalMoves

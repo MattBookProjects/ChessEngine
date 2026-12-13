@@ -303,6 +303,7 @@ std::vector<std::unique_ptr<Move>> Chessboard::getPlayerPieceLegalMoves(Player p
         );
     }
     std::printf("GET PLAYER PIECE LEGAL MOVES END %i\n",static_cast<int8_t>(piece));
+    std::printf("NUMBER OF LEGAL MOVES FOR PIECE %i: %u\n", piece, legal_moves.size());
     return legal_moves;
 }
 
